@@ -1,0 +1,8 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyc
+
+# pytest cache
+.pytest_cache/
